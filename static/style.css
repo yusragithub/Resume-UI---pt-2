@@ -1,0 +1,220 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+}
+
+nav {
+    background-color: #e05c4b;
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav h1 {
+    color: white;
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 15px;
+    font-weight: 500;
+    transition: opacity 0.2s;
+}
+
+nav a:hover {
+    opacity: 0.8;
+}
+
+.container {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.hero {
+    background: white;
+    border-radius: 10px;
+    padding: 50px 40px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.hero h2 {
+    font-size: 32px;
+    color: #e05c4b;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.message {
+    color: #e05c4b;
+    margin-top: 20px;
+    font-weight: 500;
+}
+
+.btn {
+    display: inline-block;
+    padding: 11px 26px;
+    background-color: #e05c4b;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 500;
+    border: 2px solid #e05c4b;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.btn:hover {
+    background-color: #c0392b;
+    border-color: #c0392b;
+}
+
+.btn-outline {
+    background-color: white;
+    color: #e05c4b;
+}
+
+.btn-outline:hover {
+    background-color: #e05c4b;
+    color: white;
+}
+
+.form-card {
+    background: white;
+    border-radius: 10px;
+    padding: 40px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.form-card h2 {
+    color: #e05c4b;
+    margin-bottom: 25px;
+    font-size: 24px;
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #444;
+    font-size: 14px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #333;
+    transition: border-color 0.2s;
+    font-family: inherit;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #e05c4b;
+}
+
+textarea {
+    height: 85px;
+    resize: vertical;
+}
+
+.form-submit {
+    margin-top: 25px;
+    width: 100%;
+    padding: 13px;
+    font-size: 16px;
+}
+
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: #e05c4b;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.resume-card {
+    background: white;
+    border-radius: 10px;
+    padding: 45px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.resume-header h2 {
+    font-size: 30px;
+    color: #e05c4b;
+}
+
+.resume-header .contact-info {
+    color: #666;
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+.resume-divider {
+    border: none;
+    border-top: 3px solid #e05c4b;
+    margin: 20px 0;
+}
+
+.resume-section h3 {
+    color: #e05c4b;
+    font-size: 17px;
+    border-left: 4px solid #e05c4b;
+    padding-left: 10px;
+    margin-bottom: 10px;
+    margin-top: 22px;
+}
+
+.resume-section p {
+    color: #444;
+    line-height: 1.7;
+    white-space: pre-line;
+    font-size: 14px;
+}
+
+.resume-actions {
+    margin-top: 30px;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
